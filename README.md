@@ -71,23 +71,18 @@ docker --version
 
 ## Quick Start — Terraform Deployment
 
-### 1. Clone / enter the project
-```bash
-cd chuck-norris-app/terraform
-```
-
-### 2. Initialize Terraform
+### 1. Initialize Terraform
 Downloads the `kreuzwerker/docker` provider:
 ```bash
 docker compose run --rm terraform init
 ```
 
-### 3. Review the plan
+### 2. Review the plan
 ```bash
 docker compose run --rm terraform plan
 ```
 
-### 4. Deploy
+### 3. Deploy
 ```bash
 docker compose run --rm terraform apply
 ```
@@ -98,13 +93,13 @@ Type `yes` when prompted. Terraform will:
 4. Start the app container (internal only)
 5. Start the NGINX container (port 80 → host)
 
-### 5. Access the app
+### 4. Access the app
 ```
 http://localhost
 ```
 Refresh the page to get a new joke each time!
 
-### 6. Destroy / teardown
+### 5. Destroy / teardown
 ```bash
 docker compose run --rm terraform destroy
 ```
